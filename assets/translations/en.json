@@ -1,0 +1,15 @@
+{
+  "app_name": "Yummaly",
+  "welcome": "Welcome to Yummaly",
+  "sign_in": "Sign in to continue",
+  "demo_login": "Demo Login",
+  "restaurant_meals_delivered": "Restaurant meals delivered",
+  "logout": "Logout",
+  "admin_user": "Admin User",
+  "meal_browsing_coming_soon": "Meal browsing and admin features\ncoming soon!",
+  "welcome_user": "Welcome, {name}!",
+  "loading": "Loading your culinary experience...",
+  "error": "An error occurred",
+  "network_error": "No internet connection",
+  "try_again": "Try Again"
+}
