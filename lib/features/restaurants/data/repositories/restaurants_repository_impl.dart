@@ -1,7 +1,6 @@
-import 'package:dartz/dartz.dart';
 import 'package:injectable/injectable.dart';
+import '../../../../core/data/repository_helper.dart';
 import '../../../../core/logical/abstract/models.dart';
-import '../../../../core/logical/errors/failures.dart';
 import '../../../../core/services/network_service.dart';
 import '../../../meals/domain/models/meal_model.dart';
 import '../../domain/repositories/restaurants_repository.dart';
@@ -23,37 +22,21 @@ class RestaurantsRepositoryImpl implements IRestaurantsRepository {
     int page = 1,
     int limit = 20,
   }) async {
-    try {
-      if (!await _networkService.isConnected) {
-        return const Left(NetworkFailure('No internet connection'));
-      }
-
-      final restaurants = await _remoteDataSource.getRestaurants(
+    return sendRequest<List<RestaurantModel>>(
+      () => _remoteDataSource.getRestaurants(
         filters: filters,
         page: page,
         limit: limit,
-      );
-      return Right(restaurants);
-    } on Failure catch (e) {
-      return Left(e);
-    } catch (e) {
-      return Left(ServerFailure(e.toString()));
-    }
+      ),
+      networkService: _networkService,
+    );
   }
 
   @override
   FutureEither<RestaurantModel> getRestaurantById(String id) async {
-    try {
-      if (!await _networkService.isConnected) {
-        return const Left(NetworkFailure('No internet connection'));
-      }
-
-      final restaurant = await _remoteDataSource.getRestaurantById(id);
-      return Right(restaurant);
-    } on Failure catch (e) {
-      return Left(e);
-    } catch (e) {
-      return Left(ServerFailure(e.toString()));
-    }
+    return sendRequest<RestaurantModel>(
+      () => _remoteDataSource.getRestaurantById(id),
+      networkService: _networkService,
+    );
   }
 }
