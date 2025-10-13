@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import '../../../../core/presentation/pages/home_page.dart';
-import '../../../../core/presentation/pages/splash_page.dart';
+import '../../../home/presentation/pages/home_page.dart';
+import '../../../home/presentation/pages/splash_page.dart';
 import '../cubit/auth_cubit.dart';
 import '../pages/login_page.dart';
 

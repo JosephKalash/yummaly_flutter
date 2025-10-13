@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 @singleton
 class NetworkService {
-  static const String baseUrl = 'http://192.168.0.105:3001/api';
+  static const String baseUrl = 'http://192.168.0.104:3001/api';
   static const String tokenKey = 'yummaly_token';
 
   late Dio _dio;

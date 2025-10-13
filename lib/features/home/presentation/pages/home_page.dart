@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../UI/styles/colors.dart';
-import '../../../features/meals/presentation/pages/meals_page.dart';
-import '../../../features/restaurants/presentation/pages/restaurants_page.dart';
+import '../../../../core/UI/styles/colors.dart';
 import 'dashboard_page.dart';
 import 'profile_page.dart';
+import '../../../meals/presentation/pages/meals_page.dart';
+import '../../../restaurants/presentation/pages/restaurants_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

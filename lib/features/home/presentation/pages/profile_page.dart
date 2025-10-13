@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../UI/styles/colors.dart';
-import '../../../features/authentication/presentation/cubit/auth_cubit.dart';
+import '../../../../core/UI/styles/colors.dart';
+import '../../../authentication/presentation/cubit/auth_cubit.dart';
 
 class ProfilePage extends StatelessWidget {
   const ProfilePage({super.key});

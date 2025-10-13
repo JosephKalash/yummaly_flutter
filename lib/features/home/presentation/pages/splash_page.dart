@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../UI/styles/colors.dart';
+import '../../../../core/UI/styles/colors.dart';
 
 class SplashPage extends StatelessWidget {
   const SplashPage({super.key});
