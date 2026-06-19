@@ -48,8 +48,8 @@ class MealsRemoteDataSource implements IMealsRemoteDataSource {
         if (filters.minPrice != null) queryParams['minPrice'] = filters.minPrice;
         if (filters.spiceLevel != null) queryParams['spiceLevel'] = filters.spiceLevel;
         if (filters.searchTerm != null) queryParams['search'] = filters.searchTerm;
-        if (filters.sortBy != null) queryParams['sortBy'] = filters.sortBy;
-        if (filters.sortOrder != null) queryParams['sortOrder'] = filters.sortOrder;
+        queryParams['sortBy'] = filters.sortBy;
+        queryParams['sortOrder'] = filters.sortOrder;
         if (filters.tags != null && filters.tags!.isNotEmpty) {
           queryParams['tags'] = filters.tags!.join(',');
         }
@@ -72,9 +72,7 @@ class MealsRemoteDataSource implements IMealsRemoteDataSource {
       final paginatedData = apiResponse.data!;
       final mealsData = paginatedData['data'] as List<dynamic>;
 
-      return mealsData
-          .map((json) => MealModel.fromJson(json as Map<String, dynamic>))
-          .toList();
+      return mealsData.map((json) => MealModel.fromJson(json as Map<String, dynamic>)).toList();
     } on DioException catch (e) {
       if (e.response != null) {
         final apiResponse = ApiResponse<Map<String, dynamic>>.fromJson(
@@ -118,9 +116,7 @@ class MealsRemoteDataSource implements IMealsRemoteDataSource {
         throw ServerFailure(apiResponse.error ?? 'Failed to get restaurants');
       }
 
-      return apiResponse.data!
-          .map((json) => RestaurantModel.fromJson(json as Map<String, dynamic>))
-          .toList();
+      return apiResponse.data!.map((json) => RestaurantModel.fromJson(json as Map<String, dynamic>)).toList();
     } on DioException catch (e) {
       if (e.response != null) {
         final apiResponse = ApiResponse<Map<String, dynamic>>.fromJson(
@@ -212,9 +208,7 @@ class MealsRemoteDataSource implements IMealsRemoteDataSource {
         throw ServerFailure(apiResponse.error ?? 'Failed to get restaurant meals');
       }
 
-      return apiResponse.data!
-          .map((json) => MealModel.fromJson(json as Map<String, dynamic>))
-          .toList();
+      return apiResponse.data!.map((json) => MealModel.fromJson(json as Map<String, dynamic>)).toList();
     } on DioException catch (e) {
       if (e.response != null) {
         final apiResponse = ApiResponse<Map<String, dynamic>>.fromJson(

@@ -1,0 +1,61 @@
+Analyzing yummaly_flutter...                                    
+
+   info • Don't invoke 'print' in production code • lib/core/services/network_service.dart:56:26 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/authentication/presentation/pages/login_page.dart:121:52 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/presentation/pages/login_page.dart:279:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/presentation/pages/login_page.dart:283:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/presentation/pages/login_page.dart:287:27 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/pages/profile_page.dart:68:46 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/pages/splash_page.dart:38:13 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/meal_item.dart:26:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/pro_tip_card.dart:14:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/pro_tip_card.dart:16:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/quick_actions_card.dart:17:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/quick_actions_card.dart:18:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/quick_actions_card.dart:24:53 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/quick_actions_card.dart:46:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/quick_actions_card.dart:61:23 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/recent_activity_card.dart:18:41 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/recent_activity_card.dart:26:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/recent_activity_card.dart:32:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/recent_activity_card.dart:38:11 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/stat_card.dart:27:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/upcoming_meals_card.dart:18:41 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/upcoming_meals_card.dart:26:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/upcoming_meals_card.dart:32:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/upcoming_meals_card.dart:38:11 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/presentation/widgets/upcoming_meals_card.dart:47:17 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/upcoming_meals_card.dart:87:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/widgets/welcome_header.dart:40:40 • deprecated_member_use
+warning • The operand can't be 'null', so the condition is always 'true' • lib/features/meals/data/datasources/meals_remote_datasource.dart:51:28 • unnecessary_null_comparison
+warning • The operand can't be 'null', so the condition is always 'true' • lib/features/meals/data/datasources/meals_remote_datasource.dart:52:31 • unnecessary_null_comparison
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/features/meals/domain/models/meal_model.dart:38:6 • invalid_annotation_target
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/pages/meals_page.dart:74:31 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/pages/meals_page.dart:250:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/pages/meals_page.dart:275:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/pages/meals_page.dart:363:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/pages/meals_page.dart:464:46 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/widgets/filter_bottom_sheet.dart:132:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/widgets/filter_bottom_sheet.dart:162:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/widgets/filter_bottom_sheet.dart:184:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/widgets/filter_bottom_sheet.dart:339:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/meals/presentation/widgets/filter_bottom_sheet.dart:367:27 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/widgets/meal_card.dart:27:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/meals/presentation/widgets/meal_card.dart:138:54 • deprecated_member_use
+warning • The operand can't be 'null', so the condition is always 'true' • lib/features/restaurants/data/datasources/restaurants_remote_datasource.dart:42:28 • unnecessary_null_comparison
+warning • The operand can't be 'null', so the condition is always 'true' • lib/features/restaurants/data/datasources/restaurants_remote_datasource.dart:43:31 • unnecessary_null_comparison
+warning • Unused import: 'package:dartz/dartz.dart' • lib/features/restaurants/domain/repositories/restaurants_repository.dart:1:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/pages/restaurants_page.dart:74:31 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/pages/restaurants_page.dart:245:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/pages/restaurants_page.dart:270:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/pages/restaurants_page.dart:368:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/pages/restaurants_page.dart:399:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/widgets/restaurant_card.dart:27:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/widgets/restaurant_card.dart:102:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/restaurants/presentation/widgets/restaurant_card.dart:133:54 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/widgets/restaurant_filter_bottom_sheet.dart:137:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/widgets/restaurant_filter_bottom_sheet.dart:173:41 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/widgets/restaurant_filter_bottom_sheet.dart:196:41 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/widgets/restaurant_filter_bottom_sheet.dart:356:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/restaurants/presentation/widgets/restaurant_filter_bottom_sheet.dart:395:27 • prefer_const_constructors
+

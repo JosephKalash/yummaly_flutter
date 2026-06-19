@@ -51,17 +51,17 @@ class YummalyApp extends StatelessWidget {
             locale: context.locale,
             theme: ThemeData(
               primarySwatch: MaterialColor(
-                AppColors.primary.value,
+                AppColors.primary.toARGB32(),
                 <int, Color>{
-                  50: AppColors.primary.withOpacity(0.1),
-                  100: AppColors.primary.withOpacity(0.2),
-                  200: AppColors.primary.withOpacity(0.3),
-                  300: AppColors.primary.withOpacity(0.4),
-                  400: AppColors.primary.withOpacity(0.5),
+                  50: AppColors.primary.withValues(alpha: 0.1),
+                  100: AppColors.primary.withValues(alpha: 0.2),
+                  200: AppColors.primary.withValues(alpha: 0.3),
+                  300: AppColors.primary.withValues(alpha: 0.4),
+                  400: AppColors.primary.withValues(alpha: 0.5),
                   500: AppColors.primary,
-                  600: AppColors.primary.withOpacity(0.7),
-                  700: AppColors.primary.withOpacity(0.8),
-                  800: AppColors.primary.withOpacity(0.9),
+                  600: AppColors.primary.withValues(alpha: 0.7),
+                  700: AppColors.primary.withValues(alpha: 0.8),
+                  800: AppColors.primary.withValues(alpha: 0.9),
                   900: AppColors.primary,
                 },
               ),
@@ -70,7 +70,7 @@ class YummalyApp extends StatelessWidget {
               appBarTheme: AppBarTheme(
                 backgroundColor: AppColors.background,
                 elevation: 0,
-                iconTheme: IconThemeData(color: AppColors.textPrimary),
+                iconTheme: const IconThemeData(color: AppColors.textPrimary),
                 titleTextStyle: TextStyle(
                   color: AppColors.textPrimary,
                   fontSize: 18.sp,

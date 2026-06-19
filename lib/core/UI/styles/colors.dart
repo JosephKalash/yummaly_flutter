@@ -71,4 +71,35 @@ class AppGradients {
     begin: Alignment.topCenter,
     end: Alignment.bottomCenter,
   );
+
+  // Modern decorative gradients
+  static const LinearGradient authBackground = LinearGradient(
+    colors: [
+      Color(0xFFFFF5F0),
+      Color(0xFFFFE8DC),
+      Color(0xFFFFF9F5),
+    ],
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+  );
+
+  static const LinearGradient cardGradient = LinearGradient(
+    colors: [
+      Color(0xFFFFFFFF),
+      Color(0xFFFFFAF7),
+    ],
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+  );
+
+  static LinearGradient shimmerGradient = LinearGradient(
+    colors: [
+      AppColors.primary.withOpacity(0.1),
+      AppColors.primary.withOpacity(0.3),
+      AppColors.primary.withOpacity(0.1),
+    ],
+    stops: const [0.0, 0.5, 1.0],
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+  );
 }

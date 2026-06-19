@@ -26,8 +26,7 @@ class MealModel extends BaseModel with _$MealModel {
     DateTime? updatedAt,
   }) = _MealModel;
 
-  factory MealModel.fromJson(Map<String, dynamic> json) =>
-      _$MealModelFromJson(json);
+  factory MealModel.fromJson(Map<String, dynamic> json) => _$MealModelFromJson(json);
 }
 
 @freezed
@@ -35,6 +34,7 @@ class RestaurantModel extends BaseModel with _$RestaurantModel {
   const factory RestaurantModel({
     required String id,
     required String name,
+    // ignore: invalid_annotation_target
     @JsonKey(name: 'image') @Default('') String imageUrl,
     required String cuisine,
     required double rating,
@@ -48,8 +48,7 @@ class RestaurantModel extends BaseModel with _$RestaurantModel {
     DateTime? updatedAt,
   }) = _RestaurantModel;
 
-  factory RestaurantModel.fromJson(Map<String, dynamic> json) =>
-      _$RestaurantModelFromJson(json);
+  factory RestaurantModel.fromJson(Map<String, dynamic> json) => _$RestaurantModelFromJson(json);
 }
 
 @freezed
@@ -66,8 +65,7 @@ class MealFilters with _$MealFilters {
     @Default('asc') String sortOrder,
   }) = _MealFilters;
 
-  factory MealFilters.fromJson(Map<String, dynamic> json) =>
-      _$MealFiltersFromJson(json);
+  factory MealFilters.fromJson(Map<String, dynamic> json) => _$MealFiltersFromJson(json);
 }
 
 @freezed
@@ -83,6 +81,5 @@ class RestaurantFilters with _$RestaurantFilters {
     @Default('asc') String sortOrder,
   }) = _RestaurantFilters;
 
-  factory RestaurantFilters.fromJson(Map<String, dynamic> json) =>
-      _$RestaurantFiltersFromJson(json);
+  factory RestaurantFilters.fromJson(Map<String, dynamic> json) => _$RestaurantFiltersFromJson(json);
 }

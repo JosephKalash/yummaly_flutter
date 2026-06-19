@@ -245,14 +245,23 @@ class _MealsViewState extends State<MealsView> {
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
+      useRootNavigator: false,
+      backgroundColor: Colors.transparent,
+      barrierColor: Colors.black.withOpacity(0.5),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
       ),
-      builder: (bottomSheetContext) => FilterBottomSheet(
-        currentFilters: mealsCubit.currentFilters,
-        onFiltersApplied: (filters) {
-          mealsCubit.applyFilters(filters);
-        },
+      builder: (bottomSheetContext) => Container(
+        decoration: BoxDecoration(
+          color: AppColors.surface,
+          borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
+        ),
+        child: FilterBottomSheet(
+          currentFilters: mealsCubit.currentFilters,
+          onFiltersApplied: (filters) {
+            mealsCubit.applyFilters(filters);
+          },
+        ),
       ),
     );
   }
@@ -261,10 +270,19 @@ class _MealsViewState extends State<MealsView> {
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
+      useRootNavigator: false,
+      backgroundColor: Colors.transparent,
+      barrierColor: Colors.black.withOpacity(0.5),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
       ),
-      builder: (context) => MealDetailsSheet(meal: meal),
+      builder: (context) => Container(
+        decoration: BoxDecoration(
+          color: AppColors.surface,
+          borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
+        ),
+        child: MealDetailsSheet(meal: meal),
+      ),
     );
   }
 }
@@ -279,10 +297,11 @@ class MealDetailsSheet extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return SizedBox(
       height: MediaQuery.of(context).size.height * 0.8,
-      padding: EdgeInsets.all(20.w),
-      child: Column(
+      child: Padding(
+        padding: EdgeInsets.all(20.w),
+        child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           // Handle
@@ -491,6 +510,7 @@ class MealDetailsSheet extends StatelessWidget {
             ),
           ),
         ],
+      ),
       ),
     );
   }
